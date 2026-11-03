@@ -27,7 +27,7 @@ object DiagnosticLog {
             append("CRASH thread=${thread.name}: ${error.stackTraceToString()}")
             previous?.uncaughtException(thread, error)
         }
-        append("=== PROCESS START version=0.20.0 sdk=${Build.VERSION.SDK_INT} device=${Build.MANUFACTURER}/${Build.MODEL} ===")
+        append("=== PROCESS START version=0.21.0 sdk=${Build.VERSION.SDK_INT} device=${Build.MANUFACTURER}/${Build.MODEL} ===")
     }
 
     @Synchronized

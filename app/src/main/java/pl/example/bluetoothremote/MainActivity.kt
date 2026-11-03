@@ -138,7 +138,7 @@ class MainActivity : AppCompatActivity() {
         }
         rebuildKeyboard()
         val symbols=findViewById<Button>(R.id.symbolsButton)
-        symbols.setOnClickListener { symbolsOn=!symbolsOn;symbols.text=if(symbolsOn)"ABC" else "123";shiftOn=false;findViewById<Button>(R.id.shiftButton).isSelected=false;rebuildKeyboard() }
+        symbols.setOnClickListener { symbolsOn=!symbolsOn;symbols.text=if(symbolsOn)"ABC" else "123";shiftOn=false;this@MainActivity.findViewById<Button>(R.id.shiftButton)?.isSelected=false;rebuildKeyboard() }
         val shift=findViewById<Button>(R.id.shiftButton)
         shift.setOnClickListener { if(!symbolsOn){shiftOn=!shiftOn;shift.isSelected=shiftOn} }
         findViewById<Button>(R.id.spaceButton).setOnClickListener { typeCharacter(' ') }
@@ -177,7 +177,7 @@ class MainActivity : AppCompatActivity() {
                 backgroundTintList=null;setBackgroundResource(R.drawable.button_outline)
                 setTextColor(ContextCompat.getColorStateList(this@MainActivity,R.color.button_text))
                 layoutParams=LinearLayout.LayoutParams(0,matchParentHeight(),1f).apply{setMargins(2,1,2,1)}
-                setOnClickListener { typeCharacter(if(shiftOn)ch.uppercaseChar() else ch);if(shiftOn){shiftOn=false;findViewById<Button>(R.id.shiftButton).isSelected=false} }
+                setOnClickListener { typeCharacter(if(shiftOn)ch.uppercaseChar() else ch);if(shiftOn){shiftOn=false;this@MainActivity.findViewById<Button>(R.id.shiftButton)?.isSelected=false} }
             };row.addView(button)
         }
     }
