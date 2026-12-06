@@ -1,0 +1,2 @@
+# Black Screen TV
+Toshiba CT-8563: niebieski przycisk przełącza czarną nakładkę, Wstecz usuwa ją. Strzałki lewo/prawo wysyłają poprzedni/następny utwór, góra/dół zmieniają głośność, OK pauza. Home powinien wrócić do launchera. Włącz usługę dostępności ręcznie. Bez internetu i odczytu zawartości okien. Nie jest to fizyczne wyłączenie LED. Obsługa klawiszy i sesji zależy od firmware i odtwarzacza. Kompilacja: JDK 17, Gradle 8.9, Android SDK 35, gradle :app:assembleDebug. APK: app/build/outputs/apk/debug/app-debug.apk.
