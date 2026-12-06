@@ -1,0 +1,7 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<uses-feature android:name="android.software.leanback" android:required="false"/>
+<uses-feature android:name="android.hardware.touchscreen" android:required="false"/>
+<application android:label="Black Screen TV" android:theme="@android:style/Theme.Material.NoActionBar">
+<activity android:name=".MainActivity" android:exported="true"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LEANBACK_LAUNCHER"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity>
+<service android:name=".RemoteService" android:exported="true" android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" android:label="Black Screen TV"><intent-filter><action android:name="android.accessibilityservice.AccessibilityService"/></intent-filter><meta-data android:name="android.accessibilityservice" android:resource="@xml/remote"/></service>
+</application></manifest>
